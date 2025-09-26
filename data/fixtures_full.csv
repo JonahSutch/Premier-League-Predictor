@@ -1,0 +1,381 @@
+Date,HomeTeam,AwayTeam,Matchday,Status
+2025-08-15,Liverpool,Bournemouth,1,FINISHED
+2025-08-16,Aston Villa,Newcastle,1,FINISHED
+2025-08-16,Brighton,Fulham,1,FINISHED
+2025-08-16,Sunderland,West Ham,1,FINISHED
+2025-08-16,Tottenham,Burnley,1,FINISHED
+2025-08-16,Wolverhampton,Man City,1,FINISHED
+2025-08-17,Nott'm Forest,Brentford,1,FINISHED
+2025-08-17,Chelsea,Crystal Palace,1,FINISHED
+2025-08-17,Man Utd,Arsenal,1,FINISHED
+2025-08-18,Leeds,Everton,1,FINISHED
+2025-08-22,West Ham,Chelsea,2,FINISHED
+2025-08-23,Man City,Tottenham,2,FINISHED
+2025-08-23,Bournemouth,Wolverhampton,2,FINISHED
+2025-08-23,Brentford,Aston Villa,2,FINISHED
+2025-08-23,Burnley,Sunderland,2,FINISHED
+2025-08-23,Arsenal,Leeds,2,FINISHED
+2025-08-24,Crystal Palace,Nott'm Forest,2,FINISHED
+2025-08-24,Everton,Brighton,2,FINISHED
+2025-08-24,Fulham,Man Utd,2,FINISHED
+2025-08-25,Newcastle,Liverpool,2,FINISHED
+2025-08-30,Chelsea,Fulham,3,FINISHED
+2025-08-30,Sunderland,Brentford,3,FINISHED
+2025-08-30,Man Utd,Burnley,3,FINISHED
+2025-08-30,Tottenham,Bournemouth,3,FINISHED
+2025-08-30,Wolverhampton,Everton,3,FINISHED
+2025-08-30,Leeds,Newcastle,3,FINISHED
+2025-08-31,Brighton,Man City,3,FINISHED
+2025-08-31,Nott'm Forest,West Ham,3,FINISHED
+2025-08-31,Liverpool,Arsenal,3,FINISHED
+2025-08-31,Aston Villa,Crystal Palace,3,FINISHED
+2025-09-13,Arsenal,Nott'm Forest,4,TIMED
+2025-09-13,Bournemouth,Brighton,4,TIMED
+2025-09-13,Crystal Palace,Sunderland,4,TIMED
+2025-09-13,Everton,Aston Villa,4,TIMED
+2025-09-13,Fulham,Leeds,4,TIMED
+2025-09-13,Newcastle,Wolverhampton,4,TIMED
+2025-09-13,West Ham,Tottenham,4,TIMED
+2025-09-13,Brentford,Chelsea,4,TIMED
+2025-09-14,Burnley,Liverpool,4,TIMED
+2025-09-14,Man City,Man Utd,4,TIMED
+2025-09-20,Liverpool,Everton,5,TIMED
+2025-09-20,Bournemouth,Newcastle,5,TIMED
+2025-09-20,Brighton,Tottenham,5,TIMED
+2025-09-20,Burnley,Nott'm Forest,5,TIMED
+2025-09-20,West Ham,Crystal Palace,5,TIMED
+2025-09-20,Wolverhampton,Leeds,5,TIMED
+2025-09-20,Man Utd,Chelsea,5,TIMED
+2025-09-20,Fulham,Brentford,5,TIMED
+2025-09-21,Sunderland,Aston Villa,5,TIMED
+2025-09-21,Arsenal,Man City,5,TIMED
+2025-09-27,Brentford,Man Utd,6,TIMED
+2025-09-27,Aston Villa,Fulham,6,TIMED
+2025-09-27,Crystal Palace,Liverpool,6,TIMED
+2025-09-27,Chelsea,Brighton,6,TIMED
+2025-09-27,Leeds,Bournemouth,6,TIMED
+2025-09-27,Man City,Burnley,6,TIMED
+2025-09-27,Nott'm Forest,Sunderland,6,TIMED
+2025-09-28,Tottenham,Wolverhampton,6,TIMED
+2025-09-28,Newcastle,Arsenal,6,TIMED
+2025-09-29,Everton,West Ham,6,TIMED
+2025-10-03,Bournemouth,Fulham,7,TIMED
+2025-10-04,Leeds,Tottenham,7,TIMED
+2025-10-04,Arsenal,West Ham,7,TIMED
+2025-10-04,Everton,Crystal Palace,7,TIMED
+2025-10-04,Man Utd,Sunderland,7,TIMED
+2025-10-04,Chelsea,Liverpool,7,TIMED
+2025-10-05,Aston Villa,Burnley,7,TIMED
+2025-10-05,Newcastle,Nott'm Forest,7,TIMED
+2025-10-05,Wolverhampton,Brighton,7,TIMED
+2025-10-05,Brentford,Man City,7,TIMED
+2025-10-18,Nott'm Forest,Chelsea,8,TIMED
+2025-10-18,Brighton,Newcastle,8,TIMED
+2025-10-18,Crystal Palace,Bournemouth,8,TIMED
+2025-10-18,Burnley,Leeds,8,TIMED
+2025-10-18,Man City,Everton,8,TIMED
+2025-10-18,Sunderland,Wolverhampton,8,TIMED
+2025-10-18,Fulham,Arsenal,8,TIMED
+2025-10-19,Tottenham,Aston Villa,8,TIMED
+2025-10-19,Liverpool,Man Utd,8,TIMED
+2025-10-20,West Ham,Brentford,8,TIMED
+2025-10-24,Leeds,West Ham,9,TIMED
+2025-10-25,Brentford,Liverpool,9,TIMED
+2025-10-25,Arsenal,Crystal Palace,9,TIMED
+2025-10-25,Chelsea,Sunderland,9,TIMED
+2025-10-25,Newcastle,Fulham,9,TIMED
+2025-10-25,Man Utd,Brighton,9,TIMED
+2025-10-26,Bournemouth,Nott'm Forest,9,TIMED
+2025-10-26,Aston Villa,Man City,9,TIMED
+2025-10-26,Wolverhampton,Burnley,9,TIMED
+2025-10-26,Everton,Tottenham,9,TIMED
+2025-11-01,Sunderland,Everton,10,SCHEDULED
+2025-11-01,Brighton,Leeds,10,SCHEDULED
+2025-11-01,Crystal Palace,Brentford,10,SCHEDULED
+2025-11-01,Burnley,Arsenal,10,SCHEDULED
+2025-11-01,Fulham,Wolverhampton,10,SCHEDULED
+2025-11-01,Liverpool,Aston Villa,10,SCHEDULED
+2025-11-01,Man City,Bournemouth,10,SCHEDULED
+2025-11-01,Nott'm Forest,Man Utd,10,SCHEDULED
+2025-11-01,Tottenham,Chelsea,10,SCHEDULED
+2025-11-01,West Ham,Newcastle,10,SCHEDULED
+2025-11-08,Sunderland,Arsenal,11,SCHEDULED
+2025-11-08,Aston Villa,Bournemouth,11,SCHEDULED
+2025-11-08,Crystal Palace,Brighton,11,SCHEDULED
+2025-11-08,Brentford,Newcastle,11,SCHEDULED
+2025-11-08,Chelsea,Wolverhampton,11,SCHEDULED
+2025-11-08,Everton,Fulham,11,SCHEDULED
+2025-11-08,Man City,Liverpool,11,SCHEDULED
+2025-11-08,Nott'm Forest,Leeds,11,SCHEDULED
+2025-11-08,Tottenham,Man Utd,11,SCHEDULED
+2025-11-08,West Ham,Burnley,11,SCHEDULED
+2025-11-22,Bournemouth,West Ham,12,SCHEDULED
+2025-11-22,Brighton,Brentford,12,SCHEDULED
+2025-11-22,Arsenal,Tottenham,12,SCHEDULED
+2025-11-22,Burnley,Chelsea,12,SCHEDULED
+2025-11-22,Fulham,Sunderland,12,SCHEDULED
+2025-11-22,Liverpool,Nott'm Forest,12,SCHEDULED
+2025-11-22,Leeds,Aston Villa,12,SCHEDULED
+2025-11-22,Man Utd,Everton,12,SCHEDULED
+2025-11-22,Newcastle,Man City,12,SCHEDULED
+2025-11-22,Wolverhampton,Crystal Palace,12,SCHEDULED
+2025-11-29,Sunderland,Bournemouth,13,SCHEDULED
+2025-11-29,Aston Villa,Wolverhampton,13,SCHEDULED
+2025-11-29,Crystal Palace,Man Utd,13,SCHEDULED
+2025-11-29,Brentford,Burnley,13,SCHEDULED
+2025-11-29,Chelsea,Arsenal,13,SCHEDULED
+2025-11-29,Everton,Newcastle,13,SCHEDULED
+2025-11-29,Man City,Leeds,13,SCHEDULED
+2025-11-29,Nott'm Forest,Brighton,13,SCHEDULED
+2025-11-29,Tottenham,Fulham,13,SCHEDULED
+2025-11-29,West Ham,Liverpool,13,SCHEDULED
+2025-12-03,Bournemouth,Everton,14,SCHEDULED
+2025-12-03,Brighton,Aston Villa,14,SCHEDULED
+2025-12-03,Arsenal,Brentford,14,SCHEDULED
+2025-12-03,Burnley,Crystal Palace,14,SCHEDULED
+2025-12-03,Fulham,Man City,14,SCHEDULED
+2025-12-03,Liverpool,Sunderland,14,SCHEDULED
+2025-12-03,Leeds,Chelsea,14,SCHEDULED
+2025-12-03,Man Utd,West Ham,14,SCHEDULED
+2025-12-03,Newcastle,Tottenham,14,SCHEDULED
+2025-12-03,Wolverhampton,Nott'm Forest,14,SCHEDULED
+2025-12-06,Bournemouth,Chelsea,15,SCHEDULED
+2025-12-06,Aston Villa,Arsenal,15,SCHEDULED
+2025-12-06,Brighton,West Ham,15,SCHEDULED
+2025-12-06,Everton,Nott'm Forest,15,SCHEDULED
+2025-12-06,Fulham,Crystal Palace,15,SCHEDULED
+2025-12-06,Leeds,Liverpool,15,SCHEDULED
+2025-12-06,Man City,Sunderland,15,SCHEDULED
+2025-12-06,Newcastle,Burnley,15,SCHEDULED
+2025-12-06,Tottenham,Brentford,15,SCHEDULED
+2025-12-06,Wolverhampton,Man Utd,15,SCHEDULED
+2025-12-13,Sunderland,Newcastle,16,SCHEDULED
+2025-12-13,Crystal Palace,Man City,16,SCHEDULED
+2025-12-13,Arsenal,Wolverhampton,16,SCHEDULED
+2025-12-13,Brentford,Leeds,16,SCHEDULED
+2025-12-13,Burnley,Fulham,16,SCHEDULED
+2025-12-13,Chelsea,Everton,16,SCHEDULED
+2025-12-13,Liverpool,Brighton,16,SCHEDULED
+2025-12-13,Man Utd,Bournemouth,16,SCHEDULED
+2025-12-13,Nott'm Forest,Tottenham,16,SCHEDULED
+2025-12-13,West Ham,Aston Villa,16,SCHEDULED
+2025-12-20,Bournemouth,Burnley,17,SCHEDULED
+2025-12-20,Aston Villa,Man Utd,17,SCHEDULED
+2025-12-20,Brighton,Sunderland,17,SCHEDULED
+2025-12-20,Everton,Arsenal,17,SCHEDULED
+2025-12-20,Fulham,Nott'm Forest,17,SCHEDULED
+2025-12-20,Leeds,Crystal Palace,17,SCHEDULED
+2025-12-20,Man City,West Ham,17,SCHEDULED
+2025-12-20,Newcastle,Chelsea,17,SCHEDULED
+2025-12-20,Tottenham,Liverpool,17,SCHEDULED
+2025-12-20,Wolverhampton,Brentford,17,SCHEDULED
+2025-12-27,Sunderland,Leeds,18,SCHEDULED
+2025-12-27,Crystal Palace,Tottenham,18,SCHEDULED
+2025-12-27,Arsenal,Brighton,18,SCHEDULED
+2025-12-27,Brentford,Bournemouth,18,SCHEDULED
+2025-12-27,Burnley,Everton,18,SCHEDULED
+2025-12-27,Chelsea,Aston Villa,18,SCHEDULED
+2025-12-27,Liverpool,Wolverhampton,18,SCHEDULED
+2025-12-27,Man Utd,Newcastle,18,SCHEDULED
+2025-12-27,Nott'm Forest,Man City,18,SCHEDULED
+2025-12-27,West Ham,Fulham,18,SCHEDULED
+2025-12-30,Sunderland,Man City,19,SCHEDULED
+2025-12-30,Crystal Palace,Fulham,19,SCHEDULED
+2025-12-30,Arsenal,Aston Villa,19,SCHEDULED
+2025-12-30,Brentford,Tottenham,19,SCHEDULED
+2025-12-30,Burnley,Newcastle,19,SCHEDULED
+2025-12-30,Chelsea,Bournemouth,19,SCHEDULED
+2025-12-30,Liverpool,Leeds,19,SCHEDULED
+2025-12-30,Man Utd,Wolverhampton,19,SCHEDULED
+2025-12-30,Nott'm Forest,Everton,19,SCHEDULED
+2025-12-30,West Ham,Brighton,19,SCHEDULED
+2026-01-03,Bournemouth,Arsenal,20,SCHEDULED
+2026-01-03,Aston Villa,Nott'm Forest,20,SCHEDULED
+2026-01-03,Brighton,Burnley,20,SCHEDULED
+2026-01-03,Everton,Brentford,20,SCHEDULED
+2026-01-03,Fulham,Liverpool,20,SCHEDULED
+2026-01-03,Leeds,Man Utd,20,SCHEDULED
+2026-01-03,Man City,Chelsea,20,SCHEDULED
+2026-01-03,Newcastle,Crystal Palace,20,SCHEDULED
+2026-01-03,Tottenham,Sunderland,20,SCHEDULED
+2026-01-03,Wolverhampton,West Ham,20,SCHEDULED
+2026-01-07,Bournemouth,Tottenham,21,SCHEDULED
+2026-01-07,Crystal Palace,Aston Villa,21,SCHEDULED
+2026-01-07,Arsenal,Liverpool,21,SCHEDULED
+2026-01-07,Brentford,Sunderland,21,SCHEDULED
+2026-01-07,Burnley,Man Utd,21,SCHEDULED
+2026-01-07,Everton,Wolverhampton,21,SCHEDULED
+2026-01-07,Fulham,Chelsea,21,SCHEDULED
+2026-01-07,Man City,Brighton,21,SCHEDULED
+2026-01-07,Newcastle,Leeds,21,SCHEDULED
+2026-01-07,West Ham,Nott'm Forest,21,SCHEDULED
+2026-01-17,Sunderland,Crystal Palace,22,SCHEDULED
+2026-01-17,Aston Villa,Everton,22,SCHEDULED
+2026-01-17,Brighton,Bournemouth,22,SCHEDULED
+2026-01-17,Chelsea,Brentford,22,SCHEDULED
+2026-01-17,Liverpool,Burnley,22,SCHEDULED
+2026-01-17,Leeds,Fulham,22,SCHEDULED
+2026-01-17,Man Utd,Man City,22,SCHEDULED
+2026-01-17,Nott'm Forest,Arsenal,22,SCHEDULED
+2026-01-17,Tottenham,West Ham,22,SCHEDULED
+2026-01-17,Wolverhampton,Newcastle,22,SCHEDULED
+2026-01-24,Bournemouth,Liverpool,23,SCHEDULED
+2026-01-24,Crystal Palace,Chelsea,23,SCHEDULED
+2026-01-24,Arsenal,Man Utd,23,SCHEDULED
+2026-01-24,Brentford,Nott'm Forest,23,SCHEDULED
+2026-01-24,Burnley,Tottenham,23,SCHEDULED
+2026-01-24,Everton,Leeds,23,SCHEDULED
+2026-01-24,Fulham,Brighton,23,SCHEDULED
+2026-01-24,Man City,Wolverhampton,23,SCHEDULED
+2026-01-24,Newcastle,Aston Villa,23,SCHEDULED
+2026-01-24,West Ham,Sunderland,23,SCHEDULED
+2026-01-31,Sunderland,Burnley,24,SCHEDULED
+2026-01-31,Aston Villa,Brentford,24,SCHEDULED
+2026-01-31,Brighton,Everton,24,SCHEDULED
+2026-01-31,Chelsea,West Ham,24,SCHEDULED
+2026-01-31,Liverpool,Newcastle,24,SCHEDULED
+2026-01-31,Leeds,Arsenal,24,SCHEDULED
+2026-01-31,Man Utd,Fulham,24,SCHEDULED
+2026-01-31,Nott'm Forest,Crystal Palace,24,SCHEDULED
+2026-01-31,Tottenham,Man City,24,SCHEDULED
+2026-01-31,Wolverhampton,Bournemouth,24,SCHEDULED
+2026-02-07,Bournemouth,Aston Villa,25,SCHEDULED
+2026-02-07,Brighton,Crystal Palace,25,SCHEDULED
+2026-02-07,Arsenal,Sunderland,25,SCHEDULED
+2026-02-07,Burnley,West Ham,25,SCHEDULED
+2026-02-07,Fulham,Everton,25,SCHEDULED
+2026-02-07,Liverpool,Man City,25,SCHEDULED
+2026-02-07,Leeds,Nott'm Forest,25,SCHEDULED
+2026-02-07,Man Utd,Tottenham,25,SCHEDULED
+2026-02-07,Newcastle,Brentford,25,SCHEDULED
+2026-02-07,Wolverhampton,Chelsea,25,SCHEDULED
+2026-02-11,Sunderland,Liverpool,26,SCHEDULED
+2026-02-11,Aston Villa,Brighton,26,SCHEDULED
+2026-02-11,Crystal Palace,Burnley,26,SCHEDULED
+2026-02-11,Brentford,Arsenal,26,SCHEDULED
+2026-02-11,Chelsea,Leeds,26,SCHEDULED
+2026-02-11,Everton,Bournemouth,26,SCHEDULED
+2026-02-11,Man City,Fulham,26,SCHEDULED
+2026-02-11,Nott'm Forest,Wolverhampton,26,SCHEDULED
+2026-02-11,Tottenham,Newcastle,26,SCHEDULED
+2026-02-11,West Ham,Man Utd,26,SCHEDULED
+2026-02-21,Sunderland,Fulham,27,SCHEDULED
+2026-02-21,Aston Villa,Leeds,27,SCHEDULED
+2026-02-21,Crystal Palace,Wolverhampton,27,SCHEDULED
+2026-02-21,Brentford,Brighton,27,SCHEDULED
+2026-02-21,Chelsea,Burnley,27,SCHEDULED
+2026-02-21,Everton,Man Utd,27,SCHEDULED
+2026-02-21,Man City,Newcastle,27,SCHEDULED
+2026-02-21,Nott'm Forest,Liverpool,27,SCHEDULED
+2026-02-21,Tottenham,Arsenal,27,SCHEDULED
+2026-02-21,West Ham,Bournemouth,27,SCHEDULED
+2026-02-28,Bournemouth,Sunderland,28,SCHEDULED
+2026-02-28,Brighton,Nott'm Forest,28,SCHEDULED
+2026-02-28,Arsenal,Chelsea,28,SCHEDULED
+2026-02-28,Burnley,Brentford,28,SCHEDULED
+2026-02-28,Fulham,Tottenham,28,SCHEDULED
+2026-02-28,Liverpool,West Ham,28,SCHEDULED
+2026-02-28,Leeds,Man City,28,SCHEDULED
+2026-02-28,Man Utd,Crystal Palace,28,SCHEDULED
+2026-02-28,Newcastle,Everton,28,SCHEDULED
+2026-02-28,Wolverhampton,Aston Villa,28,SCHEDULED
+2026-03-04,Bournemouth,Brentford,29,SCHEDULED
+2026-03-04,Aston Villa,Chelsea,29,SCHEDULED
+2026-03-04,Brighton,Arsenal,29,SCHEDULED
+2026-03-04,Everton,Burnley,29,SCHEDULED
+2026-03-04,Fulham,West Ham,29,SCHEDULED
+2026-03-04,Leeds,Sunderland,29,SCHEDULED
+2026-03-04,Man City,Nott'm Forest,29,SCHEDULED
+2026-03-04,Newcastle,Man Utd,29,SCHEDULED
+2026-03-04,Tottenham,Crystal Palace,29,SCHEDULED
+2026-03-04,Wolverhampton,Liverpool,29,SCHEDULED
+2026-03-14,Sunderland,Brighton,30,SCHEDULED
+2026-03-14,Crystal Palace,Leeds,30,SCHEDULED
+2026-03-14,Arsenal,Everton,30,SCHEDULED
+2026-03-14,Brentford,Wolverhampton,30,SCHEDULED
+2026-03-14,Burnley,Bournemouth,30,SCHEDULED
+2026-03-14,Chelsea,Newcastle,30,SCHEDULED
+2026-03-14,Liverpool,Tottenham,30,SCHEDULED
+2026-03-14,Man Utd,Aston Villa,30,SCHEDULED
+2026-03-14,Nott'm Forest,Fulham,30,SCHEDULED
+2026-03-14,West Ham,Man City,30,SCHEDULED
+2026-03-21,Bournemouth,Man Utd,31,SCHEDULED
+2026-03-21,Aston Villa,West Ham,31,SCHEDULED
+2026-03-21,Brighton,Liverpool,31,SCHEDULED
+2026-03-21,Everton,Chelsea,31,SCHEDULED
+2026-03-21,Fulham,Burnley,31,SCHEDULED
+2026-03-21,Leeds,Brentford,31,SCHEDULED
+2026-03-21,Man City,Crystal Palace,31,SCHEDULED
+2026-03-21,Newcastle,Sunderland,31,SCHEDULED
+2026-03-21,Tottenham,Nott'm Forest,31,SCHEDULED
+2026-03-21,Wolverhampton,Arsenal,31,SCHEDULED
+2026-04-11,Sunderland,Tottenham,32,SCHEDULED
+2026-04-11,Crystal Palace,Newcastle,32,SCHEDULED
+2026-04-11,Arsenal,Bournemouth,32,SCHEDULED
+2026-04-11,Brentford,Everton,32,SCHEDULED
+2026-04-11,Burnley,Brighton,32,SCHEDULED
+2026-04-11,Chelsea,Man City,32,SCHEDULED
+2026-04-11,Liverpool,Fulham,32,SCHEDULED
+2026-04-11,Man Utd,Leeds,32,SCHEDULED
+2026-04-11,Nott'm Forest,Aston Villa,32,SCHEDULED
+2026-04-11,West Ham,Wolverhampton,32,SCHEDULED
+2026-04-18,Newcastle,Bournemouth,33,SCHEDULED
+2026-04-18,Nott'm Forest,Burnley,33,SCHEDULED
+2026-04-18,Tottenham,Brighton,33,SCHEDULED
+2026-04-18,Aston Villa,Sunderland,33,SCHEDULED
+2026-04-18,Crystal Palace,West Ham,33,SCHEDULED
+2026-04-18,Brentford,Fulham,33,SCHEDULED
+2026-04-18,Chelsea,Man Utd,33,SCHEDULED
+2026-04-18,Everton,Liverpool,33,SCHEDULED
+2026-04-18,Leeds,Wolverhampton,33,SCHEDULED
+2026-04-18,Man City,Arsenal,33,SCHEDULED
+2026-04-25,Bournemouth,Leeds,34,SCHEDULED
+2026-04-25,Sunderland,Nott'm Forest,34,SCHEDULED
+2026-04-25,Brighton,Chelsea,34,SCHEDULED
+2026-04-25,Arsenal,Newcastle,34,SCHEDULED
+2026-04-25,Burnley,Man City,34,SCHEDULED
+2026-04-25,Fulham,Aston Villa,34,SCHEDULED
+2026-04-25,Liverpool,Crystal Palace,34,SCHEDULED
+2026-04-25,Man Utd,Brentford,34,SCHEDULED
+2026-04-25,West Ham,Everton,34,SCHEDULED
+2026-04-25,Wolverhampton,Tottenham,34,SCHEDULED
+2026-05-02,Bournemouth,Crystal Palace,35,SCHEDULED
+2026-05-02,Aston Villa,Tottenham,35,SCHEDULED
+2026-05-02,Arsenal,Fulham,35,SCHEDULED
+2026-05-02,Brentford,West Ham,35,SCHEDULED
+2026-05-02,Chelsea,Nott'm Forest,35,SCHEDULED
+2026-05-02,Everton,Man City,35,SCHEDULED
+2026-05-02,Leeds,Burnley,35,SCHEDULED
+2026-05-02,Man Utd,Liverpool,35,SCHEDULED
+2026-05-02,Newcastle,Brighton,35,SCHEDULED
+2026-05-02,Wolverhampton,Sunderland,35,SCHEDULED
+2026-05-09,Sunderland,Man Utd,36,SCHEDULED
+2026-05-09,Brighton,Wolverhampton,36,SCHEDULED
+2026-05-09,Crystal Palace,Everton,36,SCHEDULED
+2026-05-09,Burnley,Aston Villa,36,SCHEDULED
+2026-05-09,Fulham,Bournemouth,36,SCHEDULED
+2026-05-09,Liverpool,Chelsea,36,SCHEDULED
+2026-05-09,Man City,Brentford,36,SCHEDULED
+2026-05-09,Nott'm Forest,Newcastle,36,SCHEDULED
+2026-05-09,Tottenham,Leeds,36,SCHEDULED
+2026-05-09,West Ham,Arsenal,36,SCHEDULED
+2026-05-17,Bournemouth,Man City,37,SCHEDULED
+2026-05-17,Aston Villa,Liverpool,37,SCHEDULED
+2026-05-17,Arsenal,Burnley,37,SCHEDULED
+2026-05-17,Brentford,Crystal Palace,37,SCHEDULED
+2026-05-17,Chelsea,Tottenham,37,SCHEDULED
+2026-05-17,Everton,Sunderland,37,SCHEDULED
+2026-05-17,Leeds,Brighton,37,SCHEDULED
+2026-05-17,Man Utd,Nott'm Forest,37,SCHEDULED
+2026-05-17,Newcastle,West Ham,37,SCHEDULED
+2026-05-17,Wolverhampton,Fulham,37,SCHEDULED
+2026-05-24,Sunderland,Chelsea,38,SCHEDULED
+2026-05-24,Brighton,Man Utd,38,SCHEDULED
+2026-05-24,Crystal Palace,Arsenal,38,SCHEDULED
+2026-05-24,Burnley,Wolverhampton,38,SCHEDULED
+2026-05-24,Fulham,Newcastle,38,SCHEDULED
+2026-05-24,Liverpool,Brentford,38,SCHEDULED
+2026-05-24,Man City,Aston Villa,38,SCHEDULED
+2026-05-24,Nott'm Forest,Bournemouth,38,SCHEDULED
+2026-05-24,Tottenham,Everton,38,SCHEDULED
+2026-05-24,West Ham,Leeds,38,SCHEDULED
